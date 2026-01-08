@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>I.C.O.G.N.I.T.U.S</title>
+        <style>
+            body {
+                background-color: #000000;
+                color:#00FF00;
+                font-family: monospace;
+                text-align: center;
+                padding: 50px;
+            }
+            input, button {
+                padding: 10px;
+                margin: 10px;
+                background-color: #001a10;
+                border: 1px solid #00FF00;
+                color:#00FF00;
+            }
+        </style>
+    </head>
+    <body style="background-color: #000000;">
+        <h1 style="color: #00FF00; font-size: 5;"> Welcome to I.C.O.G.N.I.T.U.S </h1> <p></p>
+        <table width="100%" border="1" cellpadding="10" cellspacing="4" color="#00FF00">
+            <tr>
+                <td style="color:#00FF00" font-size: 3;>
+                    <div style="text-align: left;">
+                        <img src="bishop.png" width="300" height="300" alt="Bishop game">
+                    </div>
+                </td>
+                <td>
+                    <div style="color:#00FF00; font-size: 3; text-align: center;" font-family: 'Monospace', monospace;>
+                        <b>
+                            Vejo que vocês conseguiram chegar até aqui, parabéns. Agora, por favor! Me encontrem! Eu estou com medo que <i>eles</i> possam me encontrar, se isso acontecer, eu estou ferrado! Não quero morrer ou coisa do tipo! Fiquem atentos! Eles são... Ardilosos! Por assim dizer, não confiaria neles.
+                        </b>
+                    </div>
+                </td>
+            </tr>
+        </table> <br>
+        <table width="100%" border="1" cellpadding="10" cellspacing="0" border-color="#00FF00">
+            <tr>
+                <td style="color:#00FF00" font-size: 4;>
+                    <div style="text-align: center;">
+                        <video width="400" height="400" controls>
+                            <source src="lv_0_20260107202225.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </td>
+            </tr>
+        </table> <br>
+        <div style="color:#00FF00; font-size: 5; text-align: center;" font-family: 'Monospace', monospace;>
+            <b><i> Eu não queria que me achassem facilmente, não queria nada disso na verdade, mas eu tive que fazer isso tudo, então, já que estamos aqui e o erro foi feito, oque mais posso fazer é levar apenas <i>vocês</i> até mim. Eu espero que sejam as pessoas que estou pensando...</b>
+        </div><br>
+    
+        
+
+    <!-- Enigma 1 -->
+<h1>Enigma 1</h1>
+<p>
+    Tenho oito fileiras e oito colunas,<br>
+    reis e rainhas são as minhas fortunas.<br>
+    Começo com trinta e duas almas,<br>
+    divididas em luzes e sombras em calmas.<br>
+    Quem sou eu?
+</p>
+
+<input type="text" id="resposta1" placeholder="Digite aqui sua resposta.">
+<button onclick="verificar1()">Enviar</button>
+<p id="resultado1"></p>
+
+<script>
+    function verificar1() {
+        let resposta = document.getElementById("resposta1").value.toLowerCase().trim();
+        let resultado = document.getElementById("resultado1");
+
+        let corretas = ["tabuleiro de xadrez", "xadrez", "tabuleiro"];
+
+        if (corretas.includes(resposta)) {
+            resultado.innerHTML = "23. Que bom que você acertou! Se errasse, seria classificado como koala por mim.";
+        } else {
+            resultado.innerHTML = "O que eu tenho a dizer é que você é um koala.";
+        }
+    }
+</script>
+
+<!-- Enigma 2 -->
+<h1>Enigma 2</h1>
+<p>
+    Sou mestre da observação, mas não uso magia. <br>
+    Minha arma é a lógica, e meu escudo é a razão. <br>
+    Vejo o que outros ignoram, e transformo detalhes em verdades. <br>
+    Minha morada é envolta em fumaça de cachimbo e páginas de mistério. <br>
+    Sou chamado quando o impossível desafia a polícia, <br>
+    e meu nome ecoa como sinônimo de dedução. <br>
+    Quem sou eu?
+</p>
+
+<input type="text" id="resposta2" placeholder="Digite aqui sua resposta.">
+<button onclick="verificar2()">Enviar</button>
+<p id="resultado2"></p>
+
+<script>
+    function verificar2() {
+        let resposta = document.getElementById("resposta2").value.toLowerCase().trim();
+        let resultado = document.getElementById("resultado2");
+
+        let corretas = ["sherlock holmes", "sherlock", "holmes"];
+
+        if (corretas.includes(resposta)) {
+            resultado.innerHTML = "56. Que bom que você acertou! Se errasse, seria classificado como koala por mim.";
+        } else {
+            resultado.innerHTML = "O que eu tenho a dizer é que você é um koala.";
+        }
+    }
+</script>
+
+<!-- Enigma 3 -->
+<h1>Enigma 3</h1>
+<p>
+    Não tenho corpo, mas posso viajar o mundo. <br>
+    Não tenho boca, mas todos me escutam. <br>
+    Sou invisível, mas carrego verdades e mentiras. <br>
+    Posso unir pessoas ou destruí-las em segundos. <br>
+    Quem sou eu?
+</p>
+
+<input type="text" id="resposta3" placeholder="Digite aqui sua resposta.">
+<button onclick="verificar3()">Enviar</button>
+<p id="resultado3"></p>
+
+<script>
+    function verificar3() {
+        let resposta = document.getElementById("resposta3").value.toLowerCase().trim();
+        let resultado = document.getElementById("resultado3");
+
+        let corretas = ["transmissão", "internet"];
+
+        if (corretas.includes(resposta)) {
+            resultado.innerHTML = "1. Que bom que você acertou! Se errasse, seria classificado como koala por mim.";
+        } else {
+            resultado.innerHTML = "O que eu tenho a dizer é que você é um koala.";
+        }
+    }
+</script>
+<h1>Enigma 4</h1>
+
+<p>
+ Sete irmãs caminham em fila, <br>
+cada uma com sua própria melodia. <br>
+A primeira abre portas com suavidade, <br>
+a segunda chama com firmeza. <br>
+A terceira traz alegria, <br>
+a quarta guarda segredos. <br>
+A quinta brilha como o sol, <br>
+a sexta canta como o vento, <br>
+e a última encerra a jornada. <br>
+Unidas, criam mundos invisíveis, <br>
+separadas, são apenas sons. <br>
+Quem são elas? <br>
+</p>
+
+<input type="text" id="resposta4" placeholder="Digite aqui sua resposta">
+<button onclick="verificar4()">Enviar</button>
+<p id="resultado4"></p>
+
+<script>
+    function verificar4() {
+        let resposta = document.getElementById("resposta4").value.toLowerCase().trim();
+        let resultado = document.getElementById("resultado4");
+
+        let corretas = ["as notas musicais", "notas musicais"];
+
+        if (corretas.includes(resposta)) {
+            resultado.innerHTML = "1. Que bom que você acertou! Se errasse, seria classificado como koala por mim.";
+        } else {
+            resultado.innerHTML = "O que eu tenho a dizer é que você é um koala.";
+        }
+    }
+</script>
+<img src="12 Sem Título_20260108080425.png" width="1000" height="650">
+    </body>
+</html>
